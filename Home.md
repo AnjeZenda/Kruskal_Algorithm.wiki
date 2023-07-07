@@ -1,1 +1,1 @@
-Welcome to the Kruskal_Algorithm wiki!
+**Вики страница проекта по визуализации алгоритма Краскала**
