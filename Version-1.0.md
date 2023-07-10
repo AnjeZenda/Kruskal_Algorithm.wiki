@@ -21,7 +21,7 @@
 <img  src="https://github.com/AnjeZenda/Kruskal_Algorithm/blob/Documentation_to_version_1.0/Images/Version%201.0/Graph%20uploading.png?raw=true" width="600">
 </p>
 
-После загрузки все вершины графа будут находится в одной точке, а так же появится сообщение, которое говорит о том, что загрузка прошла успешно. Для дальнейшей работы можно переместить вершины с помощью "Raplace Node".  
+После загрузки все вершины графа будут находится в одной точке, а так же появится сообщение, которое говорит о том, что загрузка прошла успешно. Для дальнейшей работы можно переместить вершины с помощью "Replace Node".  
 
 <p align="center">
 <img  src="https://github.com/AnjeZenda/Kruskal_Algorithm/blob/Documentation_to_version_1.0/Images/Version%201.0/Graph%20was%20uploaded.png?raw=true" width="600"><br>
